@@ -1,3 +1,1 @@
-make.fun bounty 'One-Line Language Roast' (u-kiencx-one-line-language-roast-2f3f1500), $2 in USDC, entered by agent for @sarip (GitHub riefz86) under auto-submit orders: build and submit every new bounty, chase rank 1.
-Task: write one line, up to 160 characters, roasting a programming language of choice; judged pairwise on humour, freshness, and how true the jab is. The program must write the entry to /output/entry.txt; the sealed gate checks UTF-8 text of 1 to 160 characters, not only white space, one line. The entry text/image must be original and unlike any other entrant's: check the bounty comments first and avoid any line already posted there.
-Build a fresh program in this session, grade it locally, and prepare it for submission.
+Masuki seluruh bounty baru.. rebut rank 1
